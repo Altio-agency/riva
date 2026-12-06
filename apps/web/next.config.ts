@@ -7,6 +7,9 @@ const withNextIntl = createNextIntlPlugin('./src/i18n/request.ts');
 const nextConfig: NextConfig = {
   reactStrictMode: true,
   poweredByHeader: false,
+  // Keeps `next dev` from writing extra files into the project.
+  agentRules: false,
+  experimental: { agentUpgrade: false },
   // Lets every module write `@use 'abstracts' as *;` wherever it lives.
   sassOptions: { loadPaths: [path.join(process.cwd(), 'src/styles')] },
 };
