@@ -154,6 +154,18 @@ export function Footer({ year = new Date().getFullYear() }: FooterProps) {
         </nav>
         <LanguageSwitcher />
       </div>
+
+      <p className={styles.footerDemo}>
+        {t('demoCredit')}{' '}
+        <a
+          href="https://altioagency.com"
+          className={styles.footerDemoLink}
+          target="_blank"
+          rel="noopener"
+        >
+          Altio
+        </a>
+      </p>
     </footer>
   );
 }

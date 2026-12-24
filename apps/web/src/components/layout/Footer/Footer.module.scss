@@ -187,3 +187,20 @@
   padding: 0;
   list-style: none;
 }
+
+.footerDemo {
+  @include container;
+  margin-block: space(5) 0;
+  text-align: center;
+  font-size: text-size(sm);
+  color: color(muted);
+}
+
+.footerDemoLink {
+  display: inline-flex;
+  align-items: center;
+  min-block-size: var(--touch-target);
+  color: color(text);
+  text-decoration: underline;
+  @include focus-ring;
+}
