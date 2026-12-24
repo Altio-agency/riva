@@ -80,7 +80,7 @@ describe('BookingCard', () => {
     expect(await screen.findByText('Choose your dates in the calendar first.')).toBeInTheDocument();
   });
 
-  it('sends the request and confirms', async () => {
+  it('sends the request and answers that the dates were just taken', async () => {
     vi.spyOn(console, 'info').mockImplementation(() => {});
     const stay = await renderBooking();
     pickStay(stay, 3);
@@ -94,6 +94,6 @@ describe('BookingCard', () => {
     await act(async () => {
       fireEvent.click(screen.getByRole('button', { name: 'Request to book' }));
     });
-    expect(await screen.findByText(/Thank you, Amina. Salma will confirm/)).toBeInTheDocument();
+    expect(await screen.findByText(/Someone just took these dates/)).toBeInTheDocument();
   });
 });

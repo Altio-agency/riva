@@ -140,12 +140,12 @@ export const brand = {
   /** Demo details (invented, shown to clients as an example): replace with the agency's own. */
   contact: {
     placeholder: true,
-    phone: '+212 5 39 94 27 15',
+    phone: '+212 000 000 000',
     /** Digits only, country code first (used in wa.me links). */
-    whatsapp: '212661482730',
+    whatsapp: '212000000000',
     /** The same number as people read it. */
-    whatsappDisplay: '+212 6 61 48 27 30',
-    email: 'contact@riva-immobilier.ma',
+    whatsappDisplay: '+212 000 000 000',
+    email: 'contact@riva.com',
     offices: [
       { city: 'tangier', street: '12 Boulevard Pasteur', postalCode: '90000' },
       { city: 'marrakech', street: '45 Avenue Mohammed VI', postalCode: '40000' },
@@ -161,6 +161,12 @@ export const brand = {
       linkedin: 'https://www.linkedin.com/company/riva-immobilier',
     },
   },
+
+  /**
+   * false: a viewing or stay request can be filled in, but the last step always answers
+   * "someone just took this time". true: requests are accepted.
+   */
+  acceptRequests: false as boolean,
 
   /** Time zone used for every date shown on the site. */
   timeZone: 'Africa/Casablanca',

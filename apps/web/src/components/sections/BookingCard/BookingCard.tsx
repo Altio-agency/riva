@@ -170,6 +170,7 @@ export function BookingCard({
         ) : (
           <form ref={formRef} action={action} className={styles.bookingCardForm} noValidate>
             {state.status === 'failed' && <Alert tone="error">{t('errors.failed')}</Alert>}
+            {state.status === 'taken' && <Alert tone="error">{t('errors.taken')}</Alert>}
             {errors.dates && <FieldError id="booking-dates-error">{t('errors.dates')}</FieldError>}
             <input type="hidden" name="listingId" value={listingId} />
             <input type="hidden" name="checkIn" value={checkIn ?? ''} />

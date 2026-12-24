@@ -780,7 +780,8 @@
         "name": "Write your name.",
         "phone": "Write a phone number we can reach on WhatsApp.",
         "slot": "Choose a day and a time.",
-        "failed": "The request could not be sent. Try again, or message us on WhatsApp."
+        "failed": "The request could not be sent. Try again, or message us on WhatsApp.",
+        "taken": "Someone just took this time. Please choose another one."
       }
     },
     "brochure": {
@@ -836,7 +837,8 @@
         "dates": "Choose your dates in the calendar first.",
         "name": "Write your name.",
         "phone": "Write a phone number we can reach on WhatsApp.",
-        "failed": "The request could not be sent. Try again, or message us on WhatsApp."
+        "failed": "The request could not be sent. Try again, or message us on WhatsApp.",
+        "taken": "Someone just took these dates. Please choose other dates."
       }
     },
     "rules": {
@@ -1690,11 +1692,11 @@
           },
           "rights": {
             "title": "Your rights",
-            "text": "You can ask to see, correct or delete your data, and object to its use for news and offers. Use the data request form or write to privacy@riva-immobilier.ma; we answer within 30 days."
+            "text": "You can ask to see, correct or delete your data, and object to its use for news and offers. Use the data request form or write to contact@riva.com; we answer within 30 days."
           },
           "contact": {
             "title": "Contact",
-            "text": "For any question about your data: privacy@riva-immobilier.ma, or by post to Riva, 12 Boulevard Pasteur, 90000 Tangier. You may also contact the CNDP (www.cndp.ma)."
+            "text": "For any question about your data: contact@riva.com, or by post to Riva, 12 Boulevard Pasteur, 90000 Tangier. You may also contact the CNDP (www.cndp.ma)."
           }
         }
       },
@@ -1798,7 +1800,7 @@
           },
           "contact": {
             "title": "Tell us",
-            "text": "If something stops you using the site, write to contact@riva-immobilier.ma or message us on WhatsApp at +212 6 61 48 27 30. We answer within 5 working days and offer another way to get the information."
+            "text": "If something stops you using the site, write to contact@riva.com or message us on WhatsApp at +212 000 000 000. We answer within 5 working days and offer another way to get the information."
           }
         }
       },

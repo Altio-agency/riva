@@ -20,16 +20,18 @@ describe('ContactHero', () => {
     expect(whatsapp).toHaveAttribute('target', '_blank');
     expect(whatsapp).toHaveAttribute('rel', 'noopener noreferrer');
     const call = screen.getByRole('link', { name: /^Call/ });
-    expect(call).toHaveAttribute('href', 'tel:+212539942715');
+    expect(call).toHaveAttribute('href', 'tel:+212000000000');
     expect(call).not.toHaveAttribute('target');
     expect(screen.getByRole('link', { name: /^Email/ })).toHaveAttribute(
       'href',
-      'mailto:contact@riva-immobilier.ma',
+      'mailto:contact@riva.com',
     );
   });
 
   it('keeps phone numbers left to right in Arabic', () => {
     renderWithIntl(<ContactHero whatsappHref={whatsappHref} />, { locale: 'ar' });
-    expect(screen.getByText('+212 5 39 94 27 15')).toHaveAttribute('dir', 'ltr');
+    for (const number of screen.getAllByText('+212 000 000 000')) {
+      expect(number).toHaveAttribute('dir', 'ltr');
+    }
   });
 });

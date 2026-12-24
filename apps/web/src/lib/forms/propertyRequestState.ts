@@ -13,6 +13,8 @@ export type RequestState =
   | { status: 'idle' }
   | { status: 'success'; values: RequestValues }
   | { status: 'invalid'; errors: Partial<Record<RequestField, true>>; values: RequestValues }
+  /** Someone else took the time or the dates meanwhile. */
+  | { status: 'taken'; values: RequestValues }
   | { status: 'failed'; values: RequestValues };
 
 export const requestInitialState: RequestState = { status: 'idle' };

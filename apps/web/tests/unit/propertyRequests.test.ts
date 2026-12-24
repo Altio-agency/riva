@@ -104,13 +104,16 @@ describe('property request actions', () => {
   });
   const old = { ...contact, startedAt: '1' };
 
-  it('accepts a viewing and logs no personal details', async () => {
+  it('answers that the viewing time was just taken and logs no personal details', async () => {
     const day = viewingDays(todayInShop())[0]!;
     const state = await requestViewing(
       requestInitialState,
       form({ ...old, listingId: 'l-0142', day, time: '12:00' }),
     );
-    expect(state).toEqual({ status: 'success', values: { name: 'Amina' } });
+    expect(state).toEqual({
+      status: 'taken',
+      values: { name: 'Amina', phone: '+212 6 12 34 56 78' },
+    });
     const logged = JSON.stringify(vi.mocked(console.info).mock.calls);
     expect(logged).not.toContain('Amina');
     expect(logged).not.toContain('612');
@@ -138,7 +141,7 @@ describe('property request actions', () => {
     expect(
       (await requestStay(requestInitialState, form({ ...fields, checkOut: addDays(checkIn, 3) })))
         .status,
-    ).toBe('success');
+    ).toBe('taken');
     expect(
       (await requestStay(requestInitialState, form({ ...fields, listingId: 'l-0142' }))).status,
     ).toBe('failed');

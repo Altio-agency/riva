@@ -19,9 +19,9 @@ describe('ContactOffices', () => {
       'href',
       whatsappHref('Hello, I would like to visit the Tangier office.'),
     );
-    expect(screen.getAllByRole('link', { name: '+212 5 39 94 27 15' })[0]).toHaveAttribute(
+    expect(screen.getAllByRole('link', { name: '+212 000 000 000' })[0]).toHaveAttribute(
       'href',
-      'tel:+212539942715',
+      'tel:+212000000000',
     );
     expect(screen.queryByText('Your advisor')).not.toBeInTheDocument();
   });

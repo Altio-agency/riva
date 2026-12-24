@@ -780,7 +780,8 @@
         "name": "Indiquez votre nom.",
         "phone": "Indiquez un numéro joignable sur WhatsApp.",
         "slot": "Choisissez un jour et une heure.",
-        "failed": "La demande n’a pas pu être envoyée. Réessayez, ou écrivez-nous sur WhatsApp."
+        "failed": "La demande n’a pas pu être envoyée. Réessayez, ou écrivez-nous sur WhatsApp.",
+        "taken": "Quelqu’un vient de prendre ce créneau. Choisissez-en un autre."
       }
     },
     "brochure": {
@@ -836,7 +837,8 @@
         "dates": "Choisissez d’abord vos dates dans le calendrier.",
         "name": "Indiquez votre nom.",
         "phone": "Indiquez un numéro joignable sur WhatsApp.",
-        "failed": "La demande n’a pas pu être envoyée. Réessayez, ou écrivez-nous sur WhatsApp."
+        "failed": "La demande n’a pas pu être envoyée. Réessayez, ou écrivez-nous sur WhatsApp.",
+        "taken": "Quelqu’un vient de réserver ces dates. Choisissez-en d’autres."
       }
     },
     "rules": {
@@ -1690,11 +1692,11 @@
           },
           "rights": {
             "title": "Vos droits",
-            "text": "Vous pouvez demander à consulter, corriger ou supprimer vos données, et vous opposer à leur usage pour nos actualités et offres. Utilisez le formulaire de demande ou écrivez à privacy@riva-immobilier.ma ; nous répondons sous 30 jours."
+            "text": "Vous pouvez demander à consulter, corriger ou supprimer vos données, et vous opposer à leur usage pour nos actualités et offres. Utilisez le formulaire de demande ou écrivez à contact@riva.com ; nous répondons sous 30 jours."
           },
           "contact": {
             "title": "Contact",
-            "text": "Pour toute question sur vos données : privacy@riva-immobilier.ma, ou par courrier à Riva, 12 boulevard Pasteur, 90000 Tanger. Vous pouvez aussi saisir la CNDP (www.cndp.ma)."
+            "text": "Pour toute question sur vos données : contact@riva.com, ou par courrier à Riva, 12 boulevard Pasteur, 90000 Tanger. Vous pouvez aussi saisir la CNDP (www.cndp.ma)."
           }
         }
       },
@@ -1798,7 +1800,7 @@
           },
           "contact": {
             "title": "Signalez-le-nous",
-            "text": "Si quelque chose vous empêche d’utiliser le site, écrivez à contact@riva-immobilier.ma ou sur WhatsApp au +212 6 61 48 27 30. Nous répondons sous 5 jours ouvrés et vous proposons un autre moyen d’obtenir l’information."
+            "text": "Si quelque chose vous empêche d’utiliser le site, écrivez à contact@riva.com ou sur WhatsApp au +212 000 000 000. Nous répondons sous 5 jours ouvrés et vous proposons un autre moyen d’obtenir l’information."
           }
         }
       },

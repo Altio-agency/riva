@@ -1,5 +1,6 @@
 'use server';
 
+import { brand } from '@/brand.config';
 import { getListingPageById } from '@/lib/data/listings';
 import { todayInShop } from '@/lib/format/date';
 import { checkBrochure, checkStayRequest, checkViewing } from './propertyRequestRules';
@@ -11,6 +12,9 @@ import type { RequestState } from './propertyRequestState';
  * step will store them and notify the advisor.
  */
 
+/** What the form gets back, so its fields stay filled in. */
+const contactValues = ({ name, phone }: { name: string; phone: string }) => ({ name, phone });
+
 /** Book a viewing of a home for sale or to rent. */
 export async function requestViewing(
   _previous: RequestState,
@@ -21,6 +25,7 @@ export async function requestViewing(
   if (check.kind === 'invalid') return { status: 'invalid', ...check };
   const page = await getListingPageById(check.data.listingId);
   if (!page || page.listing.mode === 'stay') return { status: 'failed', values: {} };
+  if (!brand.acceptRequests) return { status: 'taken', values: contactValues(check.data) };
   console.info('viewing.request', {
     listing: page.listing.ref,
     day: check.data.day,
@@ -42,6 +47,7 @@ export async function requestStay(_previous: RequestState, form: FormData): Prom
   });
   if (check.kind === 'bot') return { status: 'success', values: {} };
   if (check.kind === 'invalid') return { status: 'invalid', ...check };
+  if (!brand.acceptRequests) return { status: 'taken', values: contactValues(check.data) };
   console.info('stay.request', {
     listing: page.listing.ref,
     checkIn: check.data.checkIn,

@@ -41,7 +41,7 @@ describe('ViewingRequest', () => {
     );
   });
 
-  it('shows errors, then thanks the visitor', async () => {
+  it('shows errors, then answers that the time was just taken', async () => {
     vi.spyOn(console, 'info').mockImplementation(() => {});
     renderCard();
     await submit();
@@ -54,6 +54,6 @@ describe('ViewingRequest', () => {
       target: { value: '+212 612 345 678' },
     });
     await submit();
-    expect(await screen.findByText(/Thank you, Amina. Omar will confirm/)).toBeInTheDocument();
+    expect(await screen.findByText(/Someone just took this time/)).toBeInTheDocument();
   });
 });

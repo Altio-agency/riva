@@ -92,6 +92,7 @@ export function ViewingRequest({
       ) : (
         <form ref={formRef} action={action} className={styles.viewingRequestForm} noValidate>
           {state.status === 'failed' && <Alert tone="error">{t('errors.failed')}</Alert>}
+          {state.status === 'taken' && <Alert tone="error">{t('errors.taken')}</Alert>}
           <fieldset className={styles.viewingRequestGroup}>
             <legend className={styles.viewingRequestLegend}>{t('day')}</legend>
             <div className={styles.viewingRequestChips}>

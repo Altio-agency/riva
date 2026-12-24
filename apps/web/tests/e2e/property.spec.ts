@@ -60,7 +60,7 @@ test.describe('property page', () => {
     expect(await page.evaluate(() => navigator.clipboard.readText())).toContain(homes.sale);
   });
 
-  test('a viewing request: errors first, then thanks', async ({ page }) => {
+  test('a viewing request: errors first, then the time was just taken', async ({ page }) => {
     await page.goto(`/en/properties/${homes.sale}`);
     await waitLikeAPerson(page);
     await page.getByRole('button', { name: /^Request / }).click();
@@ -69,7 +69,8 @@ test.describe('property page', () => {
     await page.getByRole('textbox', { name: 'Phone or WhatsApp' }).fill('+212 612 345 678');
     await page.getByRole('button', { name: '16:00' }).click();
     await page.getByRole('button', { name: /^Request .*16:00/ }).click();
-    await expect(page.getByText(/Thank you, Amina\. .* will confirm/)).toBeVisible();
+    await expect(page.getByText(/Someone just took this time/)).toBeVisible();
+    await expect(page.getByRole('textbox', { name: 'Your name' })).toHaveValue('Amina');
   });
 
   test('a stay: dates from the calendar priced in the booking card', async ({ page }) => {
@@ -91,7 +92,7 @@ test.describe('property page', () => {
     await page.getByRole('textbox', { name: 'Phone or WhatsApp' }).fill('+212 612 345 678');
     await waitLikeAPerson(page);
     await page.getByRole('button', { name: 'Request to book' }).click();
-    await expect(page.getByText(/Thank you, Amina\. .* will confirm/)).toBeVisible();
+    await expect(page.getByText(/Someone just took these dates/)).toBeVisible();
   });
 
   test('an unknown home shows the not-found page, kept out of search', async ({ page }) => {
