@@ -1692,11 +1692,11 @@
           },
           "rights": {
             "title": "Vos droits",
-            "text": "Vous pouvez demander à consulter, corriger ou supprimer vos données, et vous opposer à leur usage pour nos actualités et offres. Utilisez le formulaire de demande ou écrivez à contact@riva.com ; nous répondons sous 30 jours."
+            "text": "Vous pouvez demander à consulter, corriger ou supprimer vos données, et vous opposer à leur usage pour nos actualités et offres. Utilisez le formulaire de demande ou écrivez à contact@riva-demo.com ; nous répondons sous 30 jours."
           },
           "contact": {
             "title": "Contact",
-            "text": "Pour toute question sur vos données : contact@riva.com, ou par courrier à Riva, 12 boulevard Pasteur, 90000 Tanger. Vous pouvez aussi saisir la CNDP (www.cndp.ma)."
+            "text": "Pour toute question sur vos données : contact@riva-demo.com, ou par courrier à Riva, 12 boulevard Pasteur, 90000 Tanger. Vous pouvez aussi saisir la CNDP (www.cndp.ma)."
           }
         }
       },
@@ -1800,7 +1800,7 @@
           },
           "contact": {
             "title": "Signalez-le-nous",
-            "text": "Si quelque chose vous empêche d’utiliser le site, écrivez à contact@riva.com ou sur WhatsApp au +212 000 000 000. Nous répondons sous 5 jours ouvrés et vous proposons un autre moyen d’obtenir l’information."
+            "text": "Si quelque chose vous empêche d’utiliser le site, écrivez à contact@riva-demo.com ou sur WhatsApp au +212 000 000 000. Nous répondons sous 5 jours ouvrés et vous proposons un autre moyen d’obtenir l’information."
           }
         }
       },

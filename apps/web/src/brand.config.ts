@@ -145,7 +145,7 @@ export const brand = {
     whatsapp: '212000000000',
     /** The same number as people read it. */
     whatsappDisplay: '+212 000 000 000',
-    email: 'contact@riva.com',
+    email: 'contact@riva-demo.com',
     offices: [
       { city: 'tangier', street: '12 Boulevard Pasteur', postalCode: '90000' },
       { city: 'marrakech', street: '45 Avenue Mohammed VI', postalCode: '40000' },

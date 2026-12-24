@@ -1692,11 +1692,11 @@
           },
           "rights": {
             "title": "Your rights",
-            "text": "You can ask to see, correct or delete your data, and object to its use for news and offers. Use the data request form or write to contact@riva.com; we answer within 30 days."
+            "text": "You can ask to see, correct or delete your data, and object to its use for news and offers. Use the data request form or write to contact@riva-demo.com; we answer within 30 days."
           },
           "contact": {
             "title": "Contact",
-            "text": "For any question about your data: contact@riva.com, or by post to Riva, 12 Boulevard Pasteur, 90000 Tangier. You may also contact the CNDP (www.cndp.ma)."
+            "text": "For any question about your data: contact@riva-demo.com, or by post to Riva, 12 Boulevard Pasteur, 90000 Tangier. You may also contact the CNDP (www.cndp.ma)."
           }
         }
       },
@@ -1800,7 +1800,7 @@
           },
           "contact": {
             "title": "Tell us",
-            "text": "If something stops you using the site, write to contact@riva.com or message us on WhatsApp at +212 000 000 000. We answer within 5 working days and offer another way to get the information."
+            "text": "If something stops you using the site, write to contact@riva-demo.com or message us on WhatsApp at +212 000 000 000. We answer within 5 working days and offer another way to get the information."
           }
         }
       },

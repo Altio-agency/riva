@@ -24,7 +24,7 @@ describe('ContactHero', () => {
     expect(call).not.toHaveAttribute('target');
     expect(screen.getByRole('link', { name: /^Email/ })).toHaveAttribute(
       'href',
-      'mailto:contact@riva.com',
+      'mailto:contact@riva-demo.com',
     );
   });
 
